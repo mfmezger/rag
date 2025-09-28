@@ -11,6 +11,7 @@ dependencies = [
     "fastapi>=0.117.1",
     "logfire>=4.10.0",
     "loguru>=0.7.3",
+    "markitdown>=0.1.3",
     "pydantic-ai>=1.0.10",
     "pydantic-settings>=2.11.0",
     "python-dotenv>=1.1.1",
@@ -22,3 +23,11 @@ rag = "rag:main"
 [build-system]
 requires = ["uv_build>=0.8.22,<0.9.0"]
 build-backend = "uv_build"
+
+[tool.commitizen]
+name = "cz_conventional_commits"
+tag_format = "$version"
+version_scheme = "pep440"
+version_provider = "uv"
+update_changelog_on_bump = true
+major_version_zero = false

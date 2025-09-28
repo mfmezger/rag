@@ -98,3 +98,8 @@ repos:
     rev: v0.17.2
     hooks:
       - id: yamlfmt
+# - repo: https://github.com/commitizen-tools/commitizen
+#   rev: v1.17.0
+#   hooks:
+#     - id: commitizen
+#       stages: [commit-msg]
